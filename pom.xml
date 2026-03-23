@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>com.sebas8824.skillsjars-gen</groupId>
+    <artifactId>skillsjars-gen</artifactId>
+    <version>0.0.1-SNAPSHOT</version>
+    <name>skillsjars-gen</name>
+    <description>skillsjars-gen</description>
+    <properties>
+        <maven.compiler.source>17</maven.compiler.source>
+        <maven.compiler.target>17</maven.compiler.target>
+    </properties>
+    <dependencies>
+        <!-- Skills to download -->
+        <dependency>
+            <groupId>com.skillsjars</groupId>
+            <artifactId>sivaprasadreddy__sivalabs-agent-skills__spring-boot</artifactId>
+            <version>2026_02_23-dba3310</version>
+        </dependency>
+        <dependency>
+            <groupId>org.springaicommunity</groupId>
+            <artifactId>spring-testing-skills</artifactId>
+            <version>0.1.0-SNAPSHOT</version>
+        </dependency>
+        <dependency>
+            <groupId>com.jamesward</groupId>
+            <artifactId>skills</artifactId>
+            <version>0.0.1</version>
+        </dependency>
+        <dependency>
+            <groupId>com.skillsjars</groupId>
+            <artifactId>github__awesome-copilot__refactor</artifactId>
+            <version>2026_02_25-436de60</version>
+        </dependency>
+        <dependency>
+            <groupId>com.skillsjars</groupId>
+            <artifactId>jabrena__cursor-rules-java__110-java-maven-best-practices</artifactId>
+            <version>2026_02_23-96a0bd2</version>
+        </dependency>
+        <dependency>
+            <groupId>com.skillsjars</groupId>
+            <artifactId>jabrena__cursor-rules-java__111-java-maven-dependencies</artifactId>
+            <version>2026_02_23-96a0bd2</version>
+        </dependency>
+        <dependency>
+            <groupId>com.skillsjars</groupId>
+            <artifactId>obra__superpowers__systematic-debugging</artifactId>
+            <version>2026_02_21-e4a2375</version>
+        </dependency>
+        <dependency>
+            <groupId>com.skillsjars</groupId>
+            <artifactId>obra__superpowers__subagent-driven-development</artifactId>
+            <version>2026_02_21-e4a2375</version>
+        </dependency>
+        <dependency>
+            <groupId>com.skillsjars</groupId>
+            <artifactId>obra__superpowers__verification-before-completion</artifactId>
+            <version>2026_02_21-e4a2375</version>
+        </dependency>
+    </dependencies>
+
+    <repositories>
+        <repository>
+            <id>central-snapshots</id>
+            <url>https://central.sonatype.com/repository/maven-snapshots/</url>
+            <snapshots><enabled>true</enabled></snapshots>
+        </repository>
+    </repositories>
+
+    <build>
+        <plugins>
+            <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-compiler-plugin</artifactId>
+                <version>3.13.0</version>
+                <configuration>
+                    <source>17</source>
+                    <target>17</target>
+                </configuration>
+            </plugin>
+            <plugin>
+                <groupId>com.skillsjars</groupId>
+                <artifactId>maven-plugin</artifactId>
+                <version>0.0.6</version>
+                <executions>
+                    <execution>
+                        <goals>
+                            <goal>package</goal>
+                        </goals>
+                    </execution>
+                </executions>
+            </plugin>
+        </plugins>
+    </build>
+
+</project>
